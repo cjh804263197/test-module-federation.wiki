@@ -281,8 +281,8 @@ Webpack 官方并没有提供 Module Federation 对 Typescript 的支持，但�
 
 #### Todo
 
-[] tar-webpack-plugin 增加是否移除掉被 `压缩/解压` 的源文件的参数控制
+- [ ] tar-webpack-plugin 增加是否移除掉被 `压缩/解压` 的源文件的参数控制
 
-[] tar-webpack-plugin 补充 Readme.md
+- [ ] tar-webpack-plugin 补充 Readme.md
 
 
