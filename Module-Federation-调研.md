@@ -254,10 +254,11 @@ Webpack 官方并没有提供 Module Federation 对 Typescript 的支持，但�
     ```
     
   2. **typesOutputDir 如果不存在，则在 `yarn start` 中一直会循环编译**
-
-    ```markdown
-    原因是项目的tsconfig.json中没有配置 `"include": ["src"]` ，导致 typescript 认为整个项目下的所有文件的改动都被 watch，由于 `dts-loader` 生成了类型定义文件，触发了watch，然后又 Compiling，进入了一个死循环
-    ```
+    
+     ```markdown
+     原因是项目的tsconfig.json中没有配置 `"include": ["src"]` ，导致 typescript 认为整个项目下的所有文件的改动都被 watch，
+     由于 `dts-loader` 生成了类型定义文件，触发了watch，然后又 Compiling，进入了一个死循环
+     ```
 
 ###### 🗒 总结
 
